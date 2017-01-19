@@ -61,3 +61,17 @@ Lets say you are going to use a four column layout, but you aren't sure where th
 Using this method, a javascript function will measure the overall size, the size of the columns, and the minimum size you declare. It will then determine the best width to set the columns so they fill the space but never get smaller than your minimum size. 
 
 **Note:** Since this method relies on javascript, it's best to use as a last resort.
+
+#Content Alignment
+You may set the content within a div to align with the alignment classes:
+* `.align-tr` - Top Right
+* `.align-br` - Bottom Right
+* `.align-bl` - Top Right
+* `.align-tl` - Top Right
+* `.align-c` - Top Right
+
+You can also set a breakpoint width in the class to determine when the alignment should be unset:
+
+`<div class="col-6 align-c-720">Test</div>`
+
+In this example, the content would be centered until the viewport is less than 720px wide, at which point it would go back to the default alignment. 
