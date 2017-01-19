@@ -1,4 +1,6 @@
-## Basic Layout
+# Grids
+
+## Basic Grid
 Cottontail has a 12 column grid system. First, define a grid div. We use `grid` rather than `row` because you can set up many columns within a grid, which would then wrap.
 
 `<div class="grid"></div>`
